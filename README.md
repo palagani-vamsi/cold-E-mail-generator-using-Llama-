@@ -1,1 +1,1 @@
-# coldemailgenerato
+# coldemailgenerator
